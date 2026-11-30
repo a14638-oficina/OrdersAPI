@@ -40,7 +40,7 @@ class OrderItems(Base):
     flavour = Column("flavour", String)
     size = Column("size", String)
     unit_price = Column("unit_price", Float)
-    order = Column("order", ForeignKey(orders.id))
+    order = Column("order", ForeignKey("orders.id"))
     
     def __init__(self,quantity,flavour,size,unit_price,order):
         self.quantity = quantity
